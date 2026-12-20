@@ -17,11 +17,8 @@ defaults:
       layout: "post"
 
 projects:
-  sort_by: stars
-  # sort_by options:
-  #   - pushed
-  #   - stars
-  limit: 9
+  sort_by: pushed
+  limit: 4
   exclude:
     archived: true
     forks: true
@@ -47,26 +44,18 @@ social_media:
   # youtube: your_username
 
 topics:
-  - name: Elixir
-    web_url: https://github.com/topics/rails
-    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/elixir/elixir.png
+  - name: TypeScript
+    web_url: https://github.com/topics/typescript
+    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png
 
   - name: Angular
     web_url: https://github.com/topics/angular
     image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/angular/angular.png
 
-  - name: Ruby on Rails
-    web_url: https://github.com/topics/rails
-    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/rails/rails.png
-
-  - name: Ember.js
-    web_url: https://github.com/topics/ember
-    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/ember/ember.png
-
   - name: Node
     web_url: https://github.com/topics/node
     image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png
 
-  - name: TypeScript
-    web_url: https://github.com/topics/typescript
-    image_url: https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png
+  - name: Mise
+    web_url: https://github.com/topics/mise
+    image_url: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ08I4aMkQHYGCudooPrBW8_ac-dpZtGIZzvxSSJu8Xfw&s
